@@ -1,6 +1,6 @@
 <img src="assets/banner.png" alt="I turn ideas into working products" width="100%">
 
-## Dmitry P. | Independent Software Developer, Business Process Automation
+## Dmitry P. | AI Automation Expert: AI Agents, n8n, Claude, Workflows, Migrations
 
 I turn business ideas into working products, from the first conversation through launch.
 
